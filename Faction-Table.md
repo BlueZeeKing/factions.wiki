@@ -1,0 +1,5 @@
+ - **Name** name of the faction, VARCHAR
+ - **Description** self explanatory, VARCHAR
+ - **Color** self explanatory, VARCHAR
+ - **Open** available to join, BOOl
+ - **Power** power to claim chunks, INT
