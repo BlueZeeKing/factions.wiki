@@ -1,0 +1,1 @@
+The database is SQL based and uses H2 version 1.4.200.
